@@ -75,4 +75,8 @@ The application is fully responsive and works seamlessly on both desktop and mob
 
 ---
 
-## 📂 Project Structure
+## 🚀 Getting Started
+
+### 1️⃣ Clone the Repository
+```bash
+git clone https://github.com/your-username/age-calculator.git
